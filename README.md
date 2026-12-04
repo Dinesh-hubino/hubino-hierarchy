@@ -2,9 +2,9 @@
 
 ![Hubino-Hierarchy](https://img.shields.io/badge/Made%20with-React%20%2B%20MUI-blue?style=for-the-badge&logo=react)
 
-A highly customizable and interactive hierarchy (organization chart) component built with React. Ideal for visualizing organizational structures with powerful features like infinite drag, adjustable layouts, smooth transitions, and export options.
+A highly customizable and  interactive hierarchy (organization chart) component built with React. Ideal for visualizing organizational structures with powerful features like infinite drag, adjustable layouts, smooth transitions, and export options.
 
-## **✨ Features**
+## **✨ Features Here **
 
 - 🏗️ **Multiple Layouts**: View your hierarchy in both **horizontal** and **vertical** orientations.
 - 🔍 **Infinite Drag & Zoom**: Smooth panning and zooming with grid-based snapping.
